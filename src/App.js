@@ -5,8 +5,10 @@ import TodoList from './components/TodoList';
 function App() {
   return (
     <div className="App">
-      <h1 className="app-title">My Todo List</h1>
-      <TodoList />
+      <header className="App-header">
+        <p>Todo list </p>
+        <TodoList />
+      </header>
     </div>
   );
 }

@@ -1,8 +1,8 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders the todo app', () => {
+test('renders learn react link', () => {
   render(<App />);
-  const input = screen.getByRole('textbox');
-  expect(input).toBeInTheDocument();
+  const linkElement = screen.getByText(/learn react/i);
+  expect(linkElement).toBeInTheDocument();
 });
